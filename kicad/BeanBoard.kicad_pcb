@@ -9831,7 +9831,8 @@
 		(tags "Through hole socket strip THT 1x03 2.54mm single row")
 		(property "Reference" "J5"
 			(at 0 -2.77 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "792c783e-42d7-483a-84de-5cead54e2e5e")
 			(effects
 				(font
@@ -36280,7 +36281,8 @@
 		(tags "Through hole socket strip THT 1x03 2.54mm single row")
 		(property "Reference" "JP1"
 			(at 0 -2.77 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3a9ed6b8-3eb0-4c93-9b71-a14c132c7d0c")
 			(effects
 				(font
@@ -37880,7 +37882,8 @@
 		(tags "Through hole socket strip THT 1x03 2.54mm single row")
 		(property "Reference" "J6"
 			(at 0 -2.77 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c98c7579-6798-4d22-a044-1f9c1763d2ee")
 			(effects
 				(font
